@@ -1,0 +1,248 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 10000
+  },
+  "database": {
+    "engine": "mysql",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "user1",
+    "password": "Db#2026_user1",
+    "database": "user1_tathastu",
+    "sqlite_fallback_path": "tathastu.db"
+  },
+  "storage": {
+    "csv_filename": "TATHASTU_VERIFIED_LEADS_2025_2026.csv",
+    "venues_filename": "venues.json"
+  },
+  "pipeline": {
+    "serper_endpoint": "https://google.serper.dev/search",
+    "jina_reader_prefix": "https://r.jina.ai/",
+    "results_per_query": 10,
+    "request_timeout_seconds": 10,
+    "jina_timeout_seconds": 6,
+    "delay_between_queries_seconds": 1,
+    "delay_between_cycles_seconds": 10,
+    "max_pages_per_query": 2,
+    "target_lead_count": 1000
+  },
+  "csv_headers": [
+    "Lead_ID",
+    "Company_Name",
+    "Event_Title",
+    "Clickable_Source_Link",
+    "Event_Year",
+    "Confirmed_Delegates",
+    "Delegates_Verification_Status",
+    "Event_Dates_or_Month",
+    "Event_Location",
+    "Corporate_Domain",
+    "Decision_Maker_Target_Roles",
+    "Mail_Server_Deliverability",
+    "Quality_Score",
+    "Audit_Status",
+    "Audit_Proof_Note",
+    "Source_Citation_URL",
+    "Snippet_Evidence",
+    "Discovered_At"
+  ],
+  "target_cities": [
+    "Pench",
+    "Tadoba",
+    "Kanha",
+    "Bandhavgarh",
+    "Nagpur",
+    "Bhopal",
+    "Indore",
+    "Goa",
+    "Jaipur",
+    "Udaipur",
+    "Jim Corbett",
+    "Corbett",
+    "Ranthambore",
+    "Kabini",
+    "Sariska",
+    "Gir",
+    "Lonavala",
+    "Alibaug",
+    "Mahabaleshwar",
+    "Mumbai",
+    "Pune",
+    "Bengaluru",
+    "Bangalore",
+    "Hyderabad",
+    "Delhi",
+    "Gurugram",
+    "Noida",
+    "Chennai",
+    "Kochi",
+    "Agra",
+    "Chandigarh",
+    "Ahmedabad",
+    "Kolkata",
+    "Coorg",
+    "Ooty",
+    "Wayanad",
+    "Rishikesh",
+    "Central India"
+  ],
+  "query_templates": [
+    "site:linkedin.com/posts \"our team offsite\" India -resort -hotel -package -agency",
+    "site:linkedin.com/posts \"team offsite\" \"had a great time\" India -resort -hotel",
+    "site:linkedin.com/posts \"annual offsite\" \"team\" India -agency -package",
+    "site:linkedin.com/posts \"leadership offsite\" India -agency -vendor -package",
+    "site:linkedin.com/posts \"we hosted our offsite\" India -resort",
+    "site:linkedin.com/posts \"all hands offsite\" India -resort -hotel",
+    "site:linkedin.com/posts \"sales team offsite\" India -resort -package",
+    "site:linkedin.com/posts \"engineering offsite\" India -resort",
+    "site:linkedin.com/posts \"quarterly offsite\" India -resort",
+    "site:linkedin.com/posts \"HR team\" \"offsite\" India -agency",
+    "site:linkedin.com/posts \"offsite\" \"team\" \"bonding\" India -\"event management\" -resort",
+    "site:linkedin.com/posts \"company offsite\" India -resort -hotel -package -agency",
+    "site:linkedin.com/posts \"team retreat\" \"fun\" India -resort -agency -package",
+    "site:linkedin.com/posts \"product team offsite\" India -resort",
+    "site:linkedin.com/posts \"marketing team offsite\" India -agency",
+    "site:linkedin.com/posts \"tech team offsite\" India -resort",
+    "site:linkedin.com/posts \"our annual retreat\" \"team\" India -resort -vendor",
+    "site:linkedin.com \"team offsite\" \"celebrated\" India -\"event management\" -resort",
+    "site:linkedin.com \"successfully completed\" \"offsite\" India -\"event management\"",
+    "site:linkedin.com \"wrapped up\" \"offsite\" \"team\" India -agency",
+    "site:twitter.com \"team offsite\" India -resort -hotel -package -agency -tour",
+    "site:twitter.com \"company offsite\" India -vendor -agency -resort",
+    "site:twitter.com \"annual offsite\" \"team\" India -resort -package",
+    "site:x.com \"team offsite\" India -resort -hotel -package -agency -tour",
+    "site:x.com \"company offsite\" India -vendor -agency -resort",
+    "site:x.com \"annual offsite\" \"team\" India -resort -package"
+  ],
+  "categories": [
+    {
+      "key": "tech",
+      "name": "IT & Tech Offsites",
+      "badge_class": "badge-cat-tech",
+      "keywords": [
+        "saas",
+        "tech",
+        "software",
+        "cloud",
+        "developer",
+        "hackathon",
+        "engineering",
+        "ai",
+        "product team",
+        "technology",
+        "startup",
+        "data science"
+      ]
+    },
+    {
+      "key": "cxo",
+      "name": "Leadership & Founder Retreats",
+      "badge_class": "badge-cat-corp",
+      "keywords": [
+        "cxo",
+        "board of directors",
+        "board retreat",
+        "leadership retreat",
+        "strategy retreat",
+        "executive retreat",
+        "founders retreat",
+        "advisory board",
+        "leadership offsite",
+        "founders"
+      ]
+    },
+    {
+      "key": "bfsi",
+      "name": "BFSI & FinTech Meets",
+      "badge_class": "badge-cat-bfsi",
+      "keywords": [
+        "bfsi",
+        "banking",
+        "bank",
+        "finance",
+        "insurance",
+        "wealth",
+        "fintech",
+        "cfo",
+        "asset management",
+        "mutual fund",
+        "fund"
+      ]
+    },
+    {
+      "key": "auto_mfg",
+      "name": "Automotive & Manufacturing Meets",
+      "badge_class": "badge-cat-auto",
+      "keywords": [
+        "auto",
+        "dealer",
+        "vehicle",
+        "mobility",
+        "automotive",
+        "motors",
+        "distributor",
+        "manufacturing",
+        "industrial",
+        "plant",
+        "cement",
+        "steel"
+      ]
+    },
+    {
+      "key": "fmcg_retail",
+      "name": "Consumer & FMCG Offsites",
+      "badge_class": "badge-cat-retail",
+      "keywords": [
+        "fmcg",
+        "retail",
+        "consumer goods",
+        "brand summit",
+        "d2c",
+        "beverage",
+        "foods",
+        "apparel",
+        "lifestyle"
+      ]
+    },
+    {
+      "key": "other",
+      "name": "All-Hands & Corporate Offsites",
+      "badge_class": "badge-cat-wedding",
+      "keywords": [
+        "all hands",
+        "all-hands",
+        "annual meet",
+        "team offsite",
+        "annual offsite",
+        "team retreat",
+        "team bonding",
+        "operations",
+        "hr team",
+        "people team"
+      ]
+    }
+  ],
+  "deal_tiers": [
+    {
+      "min_delegates": 200,
+      "deal_range": "INR 35L - 60L",
+      "rooms_range": "60+ Rooms (Full Buyout)"
+    },
+    {
+      "min_delegates": 100,
+      "deal_range": "INR 20L - 35L",
+      "rooms_range": "40 - 60 Rooms"
+    },
+    {
+      "min_delegates": 50,
+      "deal_range": "INR 12L - 20L",
+      "rooms_range": "25 - 40 Rooms"
+    },
+    {
+      "min_delegates": 0,
+      "deal_range": "INR 8L - 15L",
+      "rooms_range": "15 - 25 Rooms"
+    }
+  ]
+}

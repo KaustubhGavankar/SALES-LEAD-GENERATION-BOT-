@@ -1,0 +1,34 @@
+[
+  {
+    "id": "kanha",
+    "name": "Tathastu Kanha Resort",
+    "short_name": "Kanha Resort",
+    "location": "Kanha National Park, Madhya Pradesh",
+    "rooms": "40 Forest Suites",
+    "speciality": "Corporate Offsites & Banquets",
+    "description": "Spacious estate with lush lawns and indoor conference rooms for corporate leadership retreats.",
+    "badge_class": "badge-venue-custom"
+  },
+  {
+    "id": "pench",
+    "name": "Tathastu Pench Luxury Resort",
+    "short_name": "Pench Resort",
+    "location": "Pench National Park, Madhya Pradesh",
+    "rooms": "45 Luxury Villas & Tents",
+    "room_capacity": 150,
+    "speciality": "Luxury Wildlife & MICE Conclaves",
+    "description": "Premier luxury wilderness resort with high-capacity banquet facilities and villa accommodations.",
+    "badge_class": "badge-venue-pench"
+  },
+  {
+    "id": "tadoba",
+    "name": "Tathastu Tadoba Resort",
+    "short_name": "Tadoba Resort",
+    "location": "Tadoba-Andhari Tiger Reserve, Maharashtra",
+    "rooms": "35 Luxury Cottages",
+    "room_capacity": 100,
+    "speciality": "Forest Retreats & Dealer Meets",
+    "description": "Eco-luxury wilderness retreat suited for corporate offsites and auto leadership conclaves.",
+    "badge_class": "badge-venue-tadoba"
+  }
+]
